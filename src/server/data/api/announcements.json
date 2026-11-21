@@ -1,0 +1,14 @@
+{
+  "announcements": [
+    {
+      "id": 1,
+      "priority": "high",
+      "title": "Bandwidth conservation mode enabled during peak hours."
+    },
+    {
+      "id": 2,
+      "priority": "normal",
+      "title": "Dr. Sarah Chen available for remote cardiology triage."
+    }
+  ]
+}

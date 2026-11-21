@@ -1,0 +1,8 @@
+{
+  "clinic_name": "Rural Telemedicine Health Center #20",
+  "region": "District North Subnet A",
+  "bandwidth_tier": "Low-Bandwidth Satellite/Cellular",
+  "active_station_ip": "10.0.1.2",
+  "proxy_ip": "10.0.1.3",
+  "upstream_server": "10.0.3.2"
+}

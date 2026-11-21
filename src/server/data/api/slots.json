@@ -1,0 +1,20 @@
+{
+  "available_slots": [
+    {
+      "doctor_id": "dr1",
+      "time": "09:00 AM",
+      "room": "Consult-1"
+    },
+    {
+      "doctor_id": "dr2",
+      "time": "10:30 AM",
+      "room": "Cardio-A"
+    },
+    {
+      "doctor_id": "dr5",
+      "time": "02:00 PM",
+      "room": "Pediatrics-2"
+    }
+  ],
+  "last_updated": "2026-11-21T10:00:00Z"
+}

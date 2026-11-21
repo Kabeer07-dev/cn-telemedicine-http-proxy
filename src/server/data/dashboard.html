@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Telemedicine Rural Health Portal</title>
+    <!-- 2 CSS Objects -->
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link rel="stylesheet" href="/static/css/dashboard.css">
+</head>
+<body>
+    <header class="header">
+        <!-- 1 Logo Object -->
+        <img src="/static/images/logo.png" alt="Portal Logo" class="logo">
+        <h1>Rural Telemedicine Portal</h1>
+        <div class="status-indicator">
+            <!-- 4 Icon Objects -->
+            <img src="/static/images/icons/hospital.png" alt="Hospital" class="icon">
+            <img src="/static/images/icons/stethoscope.png" alt="Stethoscope" class="icon">
+            <img src="/static/images/icons/pulse.png" alt="Pulse" class="icon">
+            <img src="/static/images/icons/ecg.png" alt="ECG" class="icon">
+        </div>
+    </header>
+
+    <main class="dashboard-grid">
+        <!-- 6 Doctor Photo Objects -->
+        <div class="card doctor-card">
+            <img src="/static/images/doctors/dr1.jpg" alt="Dr. 1">
+            <h3>Dr. Sarah Chen</h3>
+            <p>Cardiology Specialist</p>
+        </div>
+        <div class="card doctor-card">
+            <img src="/static/images/doctors/dr2.jpg" alt="Dr. 2">
+            <h3>Dr. Marcus Vance</h3>
+            <p>Internal Medicine</p>
+        </div>
+        <div class="card doctor-card">
+            <img src="/static/images/doctors/dr3.jpg" alt="Dr. 3">
+            <h3>Dr. Elena Rostova</h3>
+            <p>Neurology Consultant</p>
+        </div>
+        <div class="card doctor-card">
+            <img src="/static/images/doctors/dr4.jpg" alt="Dr. 4">
+            <h3>Dr. Tariq Al-Mansoor</h3>
+            <p>Emergency Tele-Triage</p>
+        </div>
+        <div class="card doctor-card">
+            <img src="/static/images/doctors/dr5.jpg" alt="Dr. 5">
+            <h3>Dr. Priya Patel</h3>
+            <p>Pediatric Care</p>
+        </div>
+        <div class="card doctor-card">
+            <img src="/static/images/doctors/dr6.jpg" alt="Dr. 6">
+            <h3>Dr. David Kim</h3>
+            <p>Radiology & Diagnostics</p>
+        </div>
+
+        <!-- 2 PDF Documentation Links -->
+        <div class="card docs-card">
+            <h3>Clinical Documentation</h3>
+            <ul>
+                <li><a href="/static/docs/protocol.pdf">Emergency Tele-Consult Protocol (PDF)</a></li>
+                <li><a href="/static/docs/clinical_guidelines.pdf">Clinical Guidelines 2026 (PDF)</a></li>
+            </ul>
+        </div>
+    </main>
+
+    <!-- 3 JSON Data Endpoints referenced by scripts -->
+    <script>
+        window.TELEMED_FEEDS = [
+            "/api/slots.json",
+            "/api/clinic.json",
+            "/api/announcements.json"
+        ];
+    </script>
+    <!-- 2 JS Objects -->
+    <script src="/static/js/app.js"></script>
+    <script src="/static/js/telemed.js"></script>
+</body>
+</html>
