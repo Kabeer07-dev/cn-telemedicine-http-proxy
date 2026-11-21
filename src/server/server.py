@@ -252,7 +252,8 @@ class HttpServer:
         }
         if he.headers:
             headers.update(he.headers)
-        return HttpResponse(he.status_code, he.message, headers, body)
+        standard_reason = STATUS_CODES.get(he.status_code, "Error")
+        return HttpResponse(he.status_code, standard_reason, headers, body)
 
     def _send_error_response(
         self,

@@ -30,7 +30,7 @@ server:
 
 proxy:
 	@echo "Starting Caching Proxy in namespace 'proxy'..."
-	@sudo ip netns exec proxy $(PYTHON) -m src.proxy.proxy --host 10.0.1.3 --port 8080 --server-host 10.0.3.2 --server-port 8000
+	@sudo ip netns exec proxy $(PYTHON) -m src.proxy.proxy --listen 10.0.1.3:8080 --upstream 10.0.3.2:8000
 
 test:
 	@echo "Running integration and compliance test suite..."

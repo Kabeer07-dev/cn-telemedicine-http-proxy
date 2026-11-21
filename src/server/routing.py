@@ -43,7 +43,7 @@ class Router:
 
         # 3. Explicit Mock 404: GET/HEAD /doctors/retired.jpg
         if path in ("/doctors/retired.jpg", "/static/images/doctors/retired.jpg"):
-            raise HttpError(404, "Doctor retired and not found")
+            raise HttpError(404, "Not Found")
 
         # 4. Telemedicine private patient report: GET/HEAD /patient/report/123
         if path == "/patient/report/123":
@@ -119,7 +119,7 @@ class Router:
             "patient_id": "123",
             "name": "Jane Doe",
             "diagnosis": "Cardiovascular Hypertension (Stage 1)",
-            "telemetry_rtt_tier": "Rural Satellite Link (Subnet A)",
+            "synthetic_data": True,
             "vital_signs": {
                 "blood_pressure": "138/88 mmHg",
                 "heart_rate": "74 bpm",

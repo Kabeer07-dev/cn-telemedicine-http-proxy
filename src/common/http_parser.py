@@ -29,6 +29,31 @@ STATUS_CODES = {
     505: "HTTP Version Not Supported",
 }
 
+# RFC 7230 Section 3.3.3 / RFC 7232:
+# Any response to a HEAD request and any response with a 1xx (Informational),
+# 204 (No Content), or 304 (Not Modified) status code MUST NOT include a message body.
+# A client or proxy MUST NOT attempt to read a body for these responses, even if
+# Content-Length or Transfer-Encoding headers are present in the response headers.
+NO_BODY_STATUS_CODES = {204, 304}
+
+
+def response_expects_body(request_method: str, status_code: int) -> bool:
+    """
+    Returns False if the response MUST NOT have a message body per RFC 7230/7232:
+    - Responses to HEAD requests
+    - 1xx Informational responses
+    - 204 No Content
+    - 304 Not Modified
+    Otherwise returns True.
+    """
+    if request_method.upper() == "HEAD":
+        return False
+    if 100 <= status_code < 200:
+        return False
+    if status_code in NO_BODY_STATUS_CODES:
+        return False
+    return True
+
 
 class HttpError(Exception):
     """Represents an HTTP protocol or application error with a status code."""
