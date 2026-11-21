@@ -1,0 +1,2 @@
+default via 10.0.1.1 dev veth-p-r1 
+10.0.1.0/24 dev veth-p-r1 proto kernel scope link src 10.0.1.3 

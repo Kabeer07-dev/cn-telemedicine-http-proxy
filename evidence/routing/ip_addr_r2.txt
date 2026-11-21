@@ -1,0 +1,3 @@
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+veth-r2-r1@if16  UP             10.0.2.2/30 fe80::e4eb:e7ff:fe63:f2ed/64 
+veth-r2-s@if17   UP             10.0.3.1/24 fe80::a4c3:13ff:fe8d:7344/64 
