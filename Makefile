@@ -32,13 +32,17 @@ proxy:
 	@echo "Starting Caching Proxy in namespace 'proxy'..."
 	@sudo ip netns exec proxy $(PYTHON) -m src.proxy.proxy --listen 10.0.1.3:8080 --upstream 10.0.3.2:8000
 
+client:
+	@echo "Running Benchmark Client in namespace 'client'..."
+	@sudo ip netns exec client $(PYTHON) -m src.client.client $(ARGS)
+
 test:
 	@echo "Running integration and compliance test suite..."
 	@pytest -v tests/
 
 run-all:
 	@echo "Running complete benchmark matrix..."
-	@$(PYTHON) -m benchmarks.run_matrix
+	@sudo $(PYTHON) -m benchmarks.run_matrix
 
 analyze:
 	@echo "Generating analysis figures and summary tables..."

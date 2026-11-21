@@ -317,17 +317,18 @@ class HttpServer:
             while self.running:
                 try:
                     client_sock, client_addr = self.server_sock.accept()
+                    client_sock.setsockopt(socket.IPPROTO_TCP, socket.TCP_NODELAY, 1)
                 except (socket.timeout, OSError):
                     if not self.running:
                         break
                     continue
 
-                conn_counter += 1
-                conn_id = f"conn-{conn_counter}"
-                with self._stats_lock:
-                    self.total_connections += 1
-
                 try:
+                    conn_counter += 1
+                    conn_id = f"conn-{conn_counter}"
+                    with self._stats_lock:
+                        self.total_connections += 1
+
                     self.work_queue.put((client_sock, client_addr, conn_id), timeout=2.0)
                 except queue.Full:
                     # Queue is full, send 503 Service Unavailable
@@ -335,7 +336,15 @@ class HttpServer:
                         client_sock, f"{client_addr[0]}:{client_addr[1]}",
                         conn_id, 1, HttpError(503, "Service Unavailable (Queue Full)"), time.time()
                     )
-                    client_sock.close()
+                    try:
+                        client_sock.close()
+                    except Exception:
+                        pass
+                except Exception as e:
+                    try:
+                        client_sock.close()
+                    except Exception:
+                        pass
 
         except KeyboardInterrupt:
             print("\n[Telemedicine Server] Shutting down gracefully...")

@@ -573,6 +573,7 @@ class CachingProxy:
             while self.running:
                 try:
                     client_sock, client_addr = self.listen_sock.accept()
+                    client_sock.setsockopt(socket.IPPROTO_TCP, socket.TCP_NODELAY, 1)
                 except (socket.timeout, OSError):
                     if not self.running:
                         break
