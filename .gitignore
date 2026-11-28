@@ -4,4 +4,7 @@ __pycache__/
 .pytest_cache/
 logs/*.log
 logs/*.jsonl
+LAPTOP/
+ZAM*
+*.log
 
