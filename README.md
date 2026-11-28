@@ -94,3 +94,4 @@ make topo-down   # Tear down namespaces and veth interfaces cleanly
 - **Stale namespaces or interfaces (`File exists`)**: Run `make topo-down` before `make topo-up` to remove leftover namespaces and `veth-*` / `br-a` devices.
 - **Address / port already in use (`Address already in use`)**: Stop lingering processes with `sudo pkill -f src.server.server; sudo pkill -f src.proxy.proxy`.
 - **CRLF line endings on `.sh` scripts (edited from Windows)**: If bash prints `\r: command not found`, normalize line endings with `sed -i 's/\r$//' scripts/*.sh demo/*.sh`.
+- **Restyled `/dashboard` UI vs. `scripts/gen_content.py`**: `scripts/gen_content.py` regenerates the original deterministic placeholder HTML/CSS/images and would overwrite the restyled healthcare portal UI in `src/server/data/`. Re-apply the restyled UI with `python3 scripts/restyle_dashboard.py` (or revert to the backed-up baseline with `python3 scripts/restyle_dashboard.py --restore`).

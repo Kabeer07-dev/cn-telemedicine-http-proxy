@@ -2,69 +2,278 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Telemedicine Rural Health Portal</title>
-    <!-- 2 CSS Objects -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Telemedicine Portal — Rural Telemedicine Portal</title>
     <link rel="stylesheet" href="/static/css/style.css">
     <link rel="stylesheet" href="/static/css/dashboard.css">
 </head>
 <body>
-    <header class="header">
-        <!-- 1 Logo Object -->
-        <img src="/static/images/logo.png" alt="Portal Logo" class="logo">
-        <h1>Rural Telemedicine Portal</h1>
-        <div class="status-indicator">
-            <!-- 4 Icon Objects -->
-            <img src="/static/images/icons/hospital.png" alt="Hospital" class="icon">
-            <img src="/static/images/icons/stethoscope.png" alt="Stethoscope" class="icon">
-            <img src="/static/images/icons/pulse.png" alt="Pulse" class="icon">
-            <img src="/static/images/icons/ecg.png" alt="ECG" class="icon">
+    <header class="topbar">
+        <div class="container topbar-inner">
+            <a href="#top" class="brand">
+                <img src="/static/images/logo.png" alt="Hospital Telemedicine Portal logo" class="logo">
+                <div class="brand-text">
+                    <span class="brand-title">Hospital Telemedicine Portal</span>
+                    <span class="brand-sub">Rural Clinic Network &middot; Rural Telemedicine Portal</span>
+                </div>
+            </a>
+            <nav class="main-nav" aria-label="Primary navigation">
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#specialists" class="nav-link">Specialists</a>
+                <a href="#updates" class="nav-link">Clinic Info</a>
+                <a href="#guides" class="nav-link">Guides</a>
+                <a href="#booking" class="nav-link nav-cta">Book &amp; Report</a>
+            </nav>
         </div>
     </header>
 
-    <main class="dashboard-grid">
-        <!-- 6 Doctor Photo Objects -->
-        <div class="card doctor-card">
-            <img src="/static/images/doctors/dr1.jpg" alt="Dr. 1">
-            <h3>Dr. Sarah Chen</h3>
-            <p>Cardiology Specialist</p>
-        </div>
-        <div class="card doctor-card">
-            <img src="/static/images/doctors/dr2.jpg" alt="Dr. 2">
-            <h3>Dr. Marcus Vance</h3>
-            <p>Internal Medicine</p>
-        </div>
-        <div class="card doctor-card">
-            <img src="/static/images/doctors/dr3.jpg" alt="Dr. 3">
-            <h3>Dr. Elena Rostova</h3>
-            <p>Neurology Consultant</p>
-        </div>
-        <div class="card doctor-card">
-            <img src="/static/images/doctors/dr4.jpg" alt="Dr. 4">
-            <h3>Dr. Tariq Al-Mansoor</h3>
-            <p>Emergency Tele-Triage</p>
-        </div>
-        <div class="card doctor-card">
-            <img src="/static/images/doctors/dr5.jpg" alt="Dr. 5">
-            <h3>Dr. Priya Patel</h3>
-            <p>Pediatric Care</p>
-        </div>
-        <div class="card doctor-card">
-            <img src="/static/images/doctors/dr6.jpg" alt="Dr. 6">
-            <h3>Dr. David Kim</h3>
-            <p>Radiology & Diagnostics</p>
-        </div>
+    <main id="top">
+        <section class="hero">
+            <div class="container hero-inner">
+                <span class="eyebrow">Rural Clinic Network &middot; Subnet A Edge Cache</span>
+                <h1>Specialist care, even on a slow connection.</h1>
+                <p class="hero-lead">
+                    Connect rural patients with hospital specialists over low-bandwidth links using
+                    persistent HTTP/1.1 connections and clinic-edge caching.
+                </p>
+                <div class="hero-actions">
+                    <a href="#booking" class="btn btn-primary">Book an appointment</a>
+                    <a href="#report-panel" class="btn btn-outline-light">View my report</a>
+                </div>
+                <div class="synthetic-notice" role="note">
+                    <strong>Demo environment:</strong> all patient data is synthetic and intended strictly for CS3001 network evaluation.
+                </div>
+            </div>
+        </section>
 
-        <!-- 2 PDF Documentation Links -->
-        <div class="card docs-card">
-            <h3>Clinical Documentation</h3>
-            <ul>
-                <li><a href="/static/docs/protocol.pdf">Emergency Tele-Consult Protocol (PDF)</a></li>
-                <li><a href="/static/docs/clinical_guidelines.pdf">Clinical Guidelines 2026 (PDF)</a></li>
-            </ul>
-        </div>
+        <section id="services" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Clinic services</h2>
+                    <p>Essential outpatient triage and diagnostics supported across the regional telemedicine link.</p>
+                </div>
+                <div class="grid grid-4">
+                    <article class="card service-card">
+                        <img src="/static/images/icons/hospital.png" alt="Clinic triage service icon" class="service-icon">
+                        <h3>Remote Triage Desk</h3>
+                        <p>Live slot coordination between rural clinics and central hospital departments.</p>
+                    </article>
+                    <article class="card service-card">
+                        <img src="/static/images/icons/stethoscope.png" alt="Specialist consult icon" class="service-icon">
+                        <h3>Specialist Consults</h3>
+                        <p>Cardiology, internal medicine, neurology, and pediatric follow-up visits.</p>
+                    </article>
+                    <article class="card service-card">
+                        <img src="/static/images/icons/pulse.png" alt="Vital signs monitoring icon" class="service-icon">
+                        <h3>Vitals &amp; Hypertension</h3>
+                        <p>Structured blood pressure, heart rate, and SpO2 review from clinic stations.</p>
+                    </article>
+                    <article class="card service-card">
+                        <img src="/static/images/icons/ecg.png" alt="Diagnostic review icon" class="service-icon">
+                        <h3>Diagnostic Review</h3>
+                        <p>Cached clinical protocols paired with fresh uncached patient report lookups.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="specialists" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Our specialists</h2>
+                    <p>Select a hospital consultant below to pre-fill your clinic appointment request.</p>
+                </div>
+                <div class="grid grid-3">
+                    <article class="card doctor-card">
+                        <img src="/static/images/doctors/dr1.jpg" alt="Portrait illustration of Dr. Sarah Chen" class="doctor-avatar">
+                        <div class="doctor-body">
+                            <h3>Dr. Sarah Chen</h3>
+                            <p class="doctor-specialty">Cardiology Specialist</p>
+                            <p class="doctor-slot">Next slot: <span data-slot-for="dr1">09:00 AM &middot; Consult-1</span></p>
+                            <button type="button" class="btn btn-secondary book-btn" data-doctor-id="dr1" data-slot="09:00 AM">Book</button>
+                        </div>
+                    </article>
+                    <article class="card doctor-card">
+                        <img src="/static/images/doctors/dr2.jpg" alt="Portrait illustration of Dr. Marcus Vance" class="doctor-avatar">
+                        <div class="doctor-body">
+                            <h3>Dr. Marcus Vance</h3>
+                            <p class="doctor-specialty">Internal Medicine</p>
+                            <p class="doctor-slot">Next slot: <span data-slot-for="dr2">10:30 AM &middot; Cardio-A</span></p>
+                            <button type="button" class="btn btn-secondary book-btn" data-doctor-id="dr2" data-slot="10:30 AM">Book</button>
+                        </div>
+                    </article>
+                    <article class="card doctor-card">
+                        <img src="/static/images/doctors/dr3.jpg" alt="Portrait illustration of Dr. Elena Rostova" class="doctor-avatar">
+                        <div class="doctor-body">
+                            <h3>Dr. Elena Rostova</h3>
+                            <p class="doctor-specialty">Neurology Consultant</p>
+                            <p class="doctor-slot">Next slot: <span data-slot-for="dr3">11:30 AM &middot; Neuro-1</span></p>
+                            <button type="button" class="btn btn-secondary book-btn" data-doctor-id="dr3" data-slot="11:30 AM">Book</button>
+                        </div>
+                    </article>
+                    <article class="card doctor-card">
+                        <img src="/static/images/doctors/dr4.jpg" alt="Portrait illustration of Dr. Tariq Al-Mansoor" class="doctor-avatar">
+                        <div class="doctor-body">
+                            <h3>Dr. Tariq Al-Mansoor</h3>
+                            <p class="doctor-specialty">Emergency Tele-Triage</p>
+                            <p class="doctor-slot">Next slot: <span data-slot-for="dr4">01:00 PM &middot; Triage-B</span></p>
+                            <button type="button" class="btn btn-secondary book-btn" data-doctor-id="dr4" data-slot="01:00 PM">Book</button>
+                        </div>
+                    </article>
+                    <article class="card doctor-card">
+                        <img src="/static/images/doctors/dr5.jpg" alt="Portrait illustration of Dr. Priya Patel" class="doctor-avatar">
+                        <div class="doctor-body">
+                            <h3>Dr. Priya Patel</h3>
+                            <p class="doctor-specialty">Pediatric Care</p>
+                            <p class="doctor-slot">Next slot: <span data-slot-for="dr5">02:00 PM &middot; Pediatrics-2</span></p>
+                            <button type="button" class="btn btn-secondary book-btn" data-doctor-id="dr5" data-slot="02:00 PM">Book</button>
+                        </div>
+                    </article>
+                    <article class="card doctor-card">
+                        <img src="/static/images/doctors/dr6.jpg" alt="Portrait illustration of Dr. David Kim" class="doctor-avatar">
+                        <div class="doctor-body">
+                            <h3>Dr. David Kim</h3>
+                            <p class="doctor-specialty">Radiology &amp; Diagnostics</p>
+                            <p class="doctor-slot">Next slot: <span data-slot-for="dr6">03:30 PM &middot; Imaging-1</span></p>
+                            <button type="button" class="btn btn-secondary book-btn" data-doctor-id="dr6" data-slot="03:30 PM">Book</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="updates" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Clinic updates &amp; network status</h2>
+                    <p>Live clinic announcements and local station routing parameters.</p>
+                </div>
+                <div class="grid grid-2">
+                    <article class="card info-card">
+                        <div class="card-header-row">
+                            <h3>Announcements</h3>
+                            <span id="announcements-cache-badge" class="badge badge-teal">max-age=30</span>
+                        </div>
+                        <ul id="announcements-list" class="announcements-list">
+                            <li>Loading clinic announcements...</li>
+                        </ul>
+                    </article>
+                    <article class="card info-card">
+                        <div class="card-header-row">
+                            <h3>Clinic information</h3>
+                            <span id="clinic-cache-badge" class="badge badge-teal">max-age=30</span>
+                        </div>
+                        <dl id="clinic-info-list" class="clinic-dl">
+                            <dt>Clinic</dt><dd>Loading...</dd>
+                            <dt>Region</dt><dd>Loading...</dd>
+                            <dt>Link Tier</dt><dd>Loading...</dd>
+                            <dt>Network Path</dt><dd>Loading...</dd>
+                        </dl>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="guides" class="section section-alt">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Patient health guides</h2>
+                    <p>Downloadable protocols cached locally at the clinic proxy for rapid access.</p>
+                </div>
+                <div class="grid grid-2">
+                    <article class="card guide-card">
+                        <div class="card-header-row">
+                            <h3>Emergency Tele-Consult Protocol</h3>
+                            <span class="badge badge-navy">PDF</span>
+                        </div>
+                        <p>Standard escalation workflow for rural clinic nurses during acute consults (340 KB).</p>
+                        <a href="/static/docs/protocol.pdf" class="btn btn-secondary">Open protocol PDF</a>
+                    </article>
+                    <article class="card guide-card">
+                        <div class="card-header-row">
+                            <h3>Clinical Guidelines 2026</h3>
+                            <span class="badge badge-navy">PDF</span>
+                        </div>
+                        <p>Updated hypertension, cardiology, and remote vitals triage handbook (460 KB).</p>
+                        <a href="/static/docs/clinical_guidelines.pdf" class="btn btn-secondary">Open guidelines PDF</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="booking" class="section">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Book an appointment &amp; view private report</h2>
+                    <p>Observe live HTTP/1.1 caching behavior: <code>POST /appointment</code> bypasses cache, and private medical records are never stored.</p>
+                </div>
+                <div class="grid grid-2">
+                    <article class="card panel-card">
+                        <div class="card-header-row">
+                            <h3>Book an appointment</h3>
+                            <span class="badge badge-teal">POST /appointment</span>
+                        </div>
+                        <form id="booking-form" class="portal-form">
+                            <div class="form-field">
+                                <label for="patient-id-input">Patient ID (synthetic)</label>
+                                <input id="patient-id-input" name="patient_id" type="text" value="123" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="doctor-select">Specialist</label>
+                                <select id="doctor-select" name="doctor_id">
+                                    <option value="dr1">Dr. Sarah Chen — Cardiology Specialist</option>
+                                    <option value="dr2">Dr. Marcus Vance — Internal Medicine</option>
+                                    <option value="dr3">Dr. Elena Rostova — Neurology Consultant</option>
+                                    <option value="dr4">Dr. Tariq Al-Mansoor — Emergency Tele-Triage</option>
+                                    <option value="dr5">Dr. Priya Patel — Pediatric Care</option>
+                                    <option value="dr6">Dr. David Kim — Radiology &amp; Diagnostics</option>
+                                </select>
+                            </div>
+                            <div class="form-field">
+                                <label for="slot-select">Preferred time slot</label>
+                                <select id="slot-select" name="slot">
+                                    <option value="09:00 AM">09:00 AM (Consult-1)</option>
+                                    <option value="10:30 AM">10:30 AM (Cardio-A)</option>
+                                    <option value="11:30 AM">11:30 AM (Neuro-1)</option>
+                                    <option value="01:00 PM">01:00 PM (Triage-B)</option>
+                                    <option value="02:00 PM">02:00 PM (Pediatrics-2)</option>
+                                    <option value="03:30 PM">03:30 PM (Imaging-1)</option>
+                                </select>
+                            </div>
+                            <button type="submit" id="confirm-booking-btn" class="btn btn-primary btn-full">Confirm booking</button>
+                        </form>
+                        <div id="booking-result" class="result-box" aria-live="polite">
+                            Submit the form to receive a confirmation ID and inspect the <code>X-Cache</code> response header.
+                        </div>
+                    </article>
+
+                    <article id="report-panel" class="card panel-card">
+                        <div class="card-header-row">
+                            <h3>My medical report</h3>
+                            <span class="badge badge-private">PRIVATE</span>
+                        </div>
+                        <div class="amber-note" role="note">
+                            Demo environment: all patient data is synthetic. Served with <code>Cache-Control: private, no-store</code> so the clinic proxy returns <code>PRIVATE-NOBYPASS</code> and never caches records.
+                        </div>
+                        <p class="panel-desc">
+                            Fetch synthetic patient record <code>#123</code> directly from the hospital origin server.
+                        </p>
+                        <button type="button" id="view-report-btn" class="btn btn-primary btn-full">View my report</button>
+                        <div id="report-result" class="result-box" aria-live="polite">
+                            Click <strong>View my report</strong> to load patient vitals and verify <code>Cache-Control</code> and <code>X-Cache</code> headers.
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
     </main>
 
-    <!-- 3 JSON Data Endpoints referenced by scripts -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>CS3001 Computer Networks, Project 20 - HTTP/1.1 server and caching proxy built from raw sockets</p>
+        </div>
+    </footer>
+
     <script>
         window.TELEMED_FEEDS = [
             "/api/slots.json",
@@ -72,7 +281,6 @@
             "/api/announcements.json"
         ];
     </script>
-    <!-- 2 JS Objects -->
     <script src="/static/js/app.js"></script>
     <script src="/static/js/telemed.js"></script>
 </body>

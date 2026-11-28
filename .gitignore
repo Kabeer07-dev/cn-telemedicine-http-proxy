@@ -7,4 +7,5 @@ logs/*.jsonl
 LAPTOP/
 ZAM*
 *.log
+backup_dashboard_original/
 
