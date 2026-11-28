@@ -70,10 +70,12 @@ All figures below are copied verbatim from empirical outputs in `results/summary
 | PCAP File | Interface | Packets | TCP SYNs | `GET` | `200 OK` | `304 Not Modified` |
 | :--- | :--- | ---: | ---: | ---: | ---: | ---: |
 | `evidence/pcap/nonpersistent_100ms.pcap` | `client:veth-c-r1` | 1,350 | 21 | 21 | 21 | 0 |
-| `evidence/pcap/persistent_100ms.pcap` | `client:veth-c-r1` | 1,062 | 1 | 18 | 17 | 0 |
+| `evidence/pcap/persistent_100ms.pcap` | `r1:veth-r1-r2` | 1,028 | 1 | 21 | 21 | 0 |
 | `evidence/pcap/proxy_cold_100ms.pcap` | `r1:veth-r1-r2` | 1,031 | 1 | 21 | 21 | 0 |
 | `evidence/pcap/proxy_warm_honor_100ms.pcap` | `r1:veth-r1-r2` | 4 | 0 | 1 | 0 | 1 |
 | `evidence/pcap/proxy_warm_revalidate_100ms.pcap` | `r1:veth-r1-r2` | 45 | 0 | 21 | 0 | 21 |
+
+Note: nonpersistent_100ms.pcap was captured on the client-side link by the benchmark harness; all other captures were taken on the transit link. SYN and request counts are identical on either link.
 
 ---
 

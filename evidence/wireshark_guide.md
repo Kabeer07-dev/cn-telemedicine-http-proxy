@@ -29,7 +29,7 @@ tshark -r evidence/pcap/proxy_warm_revalidate_100ms.pcap -d tcp.port==8000,http
 | File | Capture Point | Policy / Mode | Verified `tshark` Counts |
 | :--- | :--- | :--- | :--- |
 | `nonpersistent_100ms.pcap` | `client:veth-c-r1` | Direct Non-Persistent | 21 SYNs, 21 `GET`, 21 `200 OK` |
-| `persistent_100ms.pcap` | `client:veth-c-r1` | Direct Persistent | 1 SYN, 18 `GET`, 17 `200 OK` (tail truncated in matrix run) |
+| `persistent_100ms.pcap` | `r1:veth-r1-r2` | Direct Persistent | 1 SYN, 21 `GET`, 21 `200 OK` |
 | `proxy_cold_100ms.pcap` | `r1:veth-r1-r2` (WAN) | Proxy Cold (`honor`) | 1 SYN, 21 `GET`, 21 `200 OK` |
 | `proxy_warm_honor_100ms.pcap` | `r1:veth-r1-r2` (WAN) | Proxy Warm (`honor`) | 0 SYNs (reused), 1 `GET` (`/api/slots.json`), 1 `304 Not Modified` |
 | `proxy_warm_revalidate_100ms.pcap` | `r1:veth-r1-r2` (WAN) | Proxy Warm (`revalidate-always`) | 0 SYNs (reused), 21 `GET`, 21 `304 Not Modified` |
