@@ -1,0 +1,25 @@
+{
+  "condition_id": "20ms",
+  "condition_name": "City Clinic (20ms RTT)",
+  "rtt_target_ms": 20,
+  "rtt_measured_ms": 20.646,
+  "loss_pct": 0,
+  "mode_id": "persistent",
+  "mode_name": "Direct Persistent",
+  "round": 3,
+  "page_load_time_ms": 615.774,
+  "connections_opened": 1,
+  "total_requests": 21,
+  "bytes_received": 1226275,
+  "bytes_saved": 0,
+  "cache_hit_ratio": 0.0,
+  "count_304": 0,
+  "status_code_distribution": {
+    "200": 21
+  },
+  "x_cache_distribution": {},
+  "server_connections_accepted": 284,
+  "mean_object_latency_ms": 27.816,
+  "p95_object_latency_ms": 44.927,
+  "requests_per_second": 34.1
+}

@@ -1,0 +1,1164 @@
+[
+  {
+    "mode": "nonpersistent",
+    "target": "10.0.3.2:8000",
+    "page_load_time_ms": 6770.339,
+    "connections_opened": 21,
+    "total_requests": 21,
+    "bytes_received": 1225498,
+    "status_code_distribution": {
+      "200": 21
+    },
+    "x_cache_distribution": {},
+    "mean_object_latency_ms": 220.751,
+    "p95_object_latency_ms": 621.273,
+    "requests_per_second": 3.1,
+    "objects": [
+      {
+        "url": "/dashboard",
+        "status": 200,
+        "connect_ms": 101.267,
+        "ttfb_ms": 103.28,
+        "total_ms": 103.393,
+        "bytes": 3247,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/css/style.css",
+        "status": 200,
+        "connect_ms": 101.028,
+        "ttfb_ms": 103.635,
+        "total_ms": 103.701,
+        "bytes": 817,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/css/dashboard.css",
+        "status": 200,
+        "connect_ms": 100.296,
+        "ttfb_ms": 101.693,
+        "total_ms": 101.779,
+        "bytes": 764,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/images/logo.png",
+        "status": 200,
+        "connect_ms": 100.421,
+        "ttfb_ms": 102.186,
+        "total_ms": 202.645,
+        "bytes": 20790,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/images/icons/hospital.png",
+        "status": 200,
+        "connect_ms": 100.331,
+        "ttfb_ms": 102.02,
+        "total_ms": 202.512,
+        "bytes": 14646,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/images/icons/stethoscope.png",
+        "status": 200,
+        "connect_ms": 101.133,
+        "ttfb_ms": 104.957,
+        "total_ms": 105.64,
+        "bytes": 12598,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/images/icons/pulse.png",
+        "status": 200,
+        "connect_ms": 101.151,
+        "ttfb_ms": 103.65,
+        "total_ms": 103.801,
+        "bytes": 6453,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/images/icons/ecg.png",
+        "status": 200,
+        "connect_ms": 100.739,
+        "ttfb_ms": 105.472,
+        "total_ms": 105.764,
+        "bytes": 8501,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/images/doctors/dr1.jpg",
+        "status": 200,
+        "connect_ms": 100.655,
+        "ttfb_ms": 101.347,
+        "total_ms": 305.292,
+        "bytes": 46391,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/images/doctors/dr2.jpg",
+        "status": 200,
+        "connect_ms": 101.072,
+        "ttfb_ms": 107.476,
+        "total_ms": 309.946,
+        "bytes": 59703,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/images/doctors/dr3.jpg",
+        "status": 200,
+        "connect_ms": 100.783,
+        "ttfb_ms": 105.233,
+        "total_ms": 307.826,
+        "bytes": 74039,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/images/doctors/dr4.jpg",
+        "status": 200,
+        "connect_ms": 100.83,
+        "ttfb_ms": 104.724,
+        "total_ms": 206.672,
+        "bytes": 37175,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/images/doctors/dr5.jpg",
+        "status": 200,
+        "connect_ms": 101.331,
+        "ttfb_ms": 104.06,
+        "total_ms": 307.264,
+        "bytes": 65847,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/images/doctors/dr6.jpg",
+        "status": 200,
+        "connect_ms": 101.231,
+        "ttfb_ms": 103.329,
+        "total_ms": 306.169,
+        "bytes": 51511,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/docs/protocol.pdf",
+        "status": 200,
+        "connect_ms": 100.886,
+        "ttfb_ms": 110.836,
+        "total_ms": 621.273,
+        "bytes": 348476,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/docs/clinical_guidelines.pdf",
+        "status": 200,
+        "connect_ms": 100.749,
+        "ttfb_ms": 114.594,
+        "total_ms": 726.4,
+        "bytes": 471356,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/api/slots.json",
+        "status": 200,
+        "connect_ms": 100.92,
+        "ttfb_ms": 102.593,
+        "total_ms": 102.768,
+        "bytes": 665,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/api/clinic.json",
+        "status": 200,
+        "connect_ms": 100.92,
+        "ttfb_ms": 103.199,
+        "total_ms": 103.297,
+        "bytes": 577,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/api/announcements.json",
+        "status": 200,
+        "connect_ms": 100.61,
+        "ttfb_ms": 103.501,
+        "total_ms": 103.722,
+        "bytes": 610,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/js/app.js",
+        "status": 200,
+        "connect_ms": 100.806,
+        "ttfb_ms": 103.122,
+        "total_ms": 103.253,
+        "bytes": 654,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/js/telemed.js",
+        "status": 200,
+        "connect_ms": 100.772,
+        "ttfb_ms": 102.348,
+        "total_ms": 102.657,
+        "bytes": 678,
+        "x_cache": null,
+        "conn_reused": false
+      }
+    ],
+    "condition_id": "nonpersistent",
+    "condition_name": "Direct Non-Persistent (Server)",
+    "theory_rtt": 42,
+    "theory_plt_ms": 4200.0
+  },
+  {
+    "mode": "persistent",
+    "target": "10.0.3.2:8000",
+    "page_load_time_ms": 2628.897,
+    "connections_opened": 1,
+    "total_requests": 21,
+    "bytes_received": 1226218,
+    "status_code_distribution": {
+      "200": 21
+    },
+    "x_cache_distribution": {},
+    "mean_object_latency_ms": 119.963,
+    "p95_object_latency_ms": 204.863,
+    "requests_per_second": 7.99,
+    "objects": [
+      {
+        "url": "/dashboard",
+        "status": 200,
+        "connect_ms": 101.126,
+        "ttfb_ms": 103.293,
+        "total_ms": 103.448,
+        "bytes": 3283,
+        "x_cache": null,
+        "conn_reused": false
+      },
+      {
+        "url": "/static/css/style.css",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 102.94,
+        "total_ms": 103.152,
+        "bytes": 853,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/css/dashboard.css",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.523,
+        "total_ms": 104.648,
+        "bytes": 800,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/logo.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 102.201,
+        "total_ms": 202.587,
+        "bytes": 20826,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/hospital.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 101.069,
+        "total_ms": 101.168,
+        "bytes": 14682,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/stethoscope.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 101.049,
+        "total_ms": 116.624,
+        "bytes": 12634,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/pulse.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 101.291,
+        "total_ms": 101.375,
+        "bytes": 6489,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/ecg.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 102.257,
+        "total_ms": 102.416,
+        "bytes": 8537,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr1.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 103.618,
+        "total_ms": 204.863,
+        "bytes": 46427,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr2.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.331,
+        "total_ms": 106.735,
+        "bytes": 59739,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr3.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 103.878,
+        "total_ms": 104.834,
+        "bytes": 74075,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr4.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 103.111,
+        "total_ms": 103.43,
+        "bytes": 37211,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr5.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.398,
+        "total_ms": 105.062,
+        "bytes": 65883,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr6.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 103.061,
+        "total_ms": 103.483,
+        "bytes": 51547,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/docs/protocol.pdf",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 108.095,
+        "total_ms": 214.372,
+        "bytes": 348512,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/docs/clinical_guidelines.pdf",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 109.142,
+        "total_ms": 124.944,
+        "bytes": 471392,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/api/slots.json",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 102.855,
+        "total_ms": 102.944,
+        "bytes": 701,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/api/clinic.json",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 103.327,
+        "total_ms": 103.449,
+        "bytes": 613,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/api/announcements.json",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 103.134,
+        "total_ms": 103.261,
+        "bytes": 646,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/js/app.js",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 103.469,
+        "total_ms": 103.703,
+        "bytes": 690,
+        "x_cache": null,
+        "conn_reused": true
+      },
+      {
+        "url": "/static/js/telemed.js",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 102.63,
+        "total_ms": 102.716,
+        "bytes": 678,
+        "x_cache": null,
+        "conn_reused": true
+      }
+    ],
+    "condition_id": "persistent",
+    "condition_name": "Direct Persistent (Server)",
+    "theory_rtt": 22,
+    "theory_plt_ms": 2200.0
+  },
+  {
+    "mode": "proxy",
+    "target": "10.0.1.3:8080",
+    "page_load_time_ms": 2808.865,
+    "connections_opened": 1,
+    "total_requests": 21,
+    "bytes_received": 1226564,
+    "status_code_distribution": {
+      "200": 21
+    },
+    "x_cache_distribution": {
+      "MISS": 21
+    },
+    "mean_object_latency_ms": 131.735,
+    "p95_object_latency_ms": 225.581,
+    "requests_per_second": 7.48,
+    "objects": [
+      {
+        "url": "/dashboard",
+        "status": 200,
+        "connect_ms": 34.798,
+        "ttfb_ms": 208.046,
+        "total_ms": 208.155,
+        "bytes": 3298,
+        "x_cache": "MISS",
+        "conn_reused": false
+      },
+      {
+        "url": "/static/css/style.css",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.655,
+        "total_ms": 104.815,
+        "bytes": 868,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/css/dashboard.css",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.882,
+        "total_ms": 105.014,
+        "bytes": 815,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/logo.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 207.455,
+        "total_ms": 208.0,
+        "bytes": 20841,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/hospital.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 105.226,
+        "total_ms": 105.528,
+        "bytes": 14697,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/stethoscope.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.661,
+        "total_ms": 104.909,
+        "bytes": 12649,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/pulse.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.187,
+        "total_ms": 104.317,
+        "bytes": 6504,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/ecg.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.601,
+        "total_ms": 104.903,
+        "bytes": 8552,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr1.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 206.824,
+        "total_ms": 207.278,
+        "bytes": 46442,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr2.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 106.168,
+        "total_ms": 106.631,
+        "bytes": 59754,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr3.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 107.25,
+        "total_ms": 108.327,
+        "bytes": 74090,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr4.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 106.193,
+        "total_ms": 106.473,
+        "bytes": 37226,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr5.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 107.157,
+        "total_ms": 107.845,
+        "bytes": 65898,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr6.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 106.704,
+        "total_ms": 107.251,
+        "bytes": 51562,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/docs/protocol.pdf",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 219.462,
+        "total_ms": 225.581,
+        "bytes": 348527,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/docs/clinical_guidelines.pdf",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 220.061,
+        "total_ms": 227.603,
+        "bytes": 471407,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/api/slots.json",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 105.705,
+        "total_ms": 105.88,
+        "bytes": 716,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/api/clinic.json",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.553,
+        "total_ms": 104.636,
+        "bytes": 628,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/api/announcements.json",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 103.684,
+        "total_ms": 103.766,
+        "bytes": 661,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/js/app.js",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.439,
+        "total_ms": 104.565,
+        "bytes": 705,
+        "x_cache": "MISS",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/js/telemed.js",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.849,
+        "total_ms": 104.964,
+        "bytes": 724,
+        "x_cache": "MISS",
+        "conn_reused": true
+      }
+    ],
+    "condition_id": "proxy_cold",
+    "condition_name": "Proxy Cold (Policy: Honor)",
+    "theory_rtt": 22,
+    "theory_plt_ms": 2200.0
+  },
+  {
+    "mode": "proxy",
+    "target": "10.0.1.3:8080",
+    "page_load_time_ms": 170.666,
+    "connections_opened": 1,
+    "total_requests": 21,
+    "bytes_received": 1226555,
+    "status_code_distribution": {
+      "200": 21
+    },
+    "x_cache_distribution": {
+      "HIT": 20,
+      "REVALIDATED-304": 1
+    },
+    "mean_object_latency_ms": 7.298,
+    "p95_object_latency_ms": 11.695,
+    "requests_per_second": 123.05,
+    "objects": [
+      {
+        "url": "/dashboard",
+        "status": 200,
+        "connect_ms": 0.37,
+        "ttfb_ms": 0.798,
+        "total_ms": 0.887,
+        "bytes": 3297,
+        "x_cache": "HIT",
+        "conn_reused": false
+      },
+      {
+        "url": "/static/css/style.css",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.704,
+        "total_ms": 0.78,
+        "bytes": 867,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/css/dashboard.css",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.427,
+        "total_ms": 0.486,
+        "bytes": 814,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/logo.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.684,
+        "total_ms": 0.873,
+        "bytes": 20840,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/hospital.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.73,
+        "total_ms": 0.85,
+        "bytes": 14696,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/stethoscope.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.611,
+        "total_ms": 0.722,
+        "bytes": 12648,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/pulse.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.494,
+        "total_ms": 0.581,
+        "bytes": 6503,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/ecg.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.614,
+        "total_ms": 0.713,
+        "bytes": 8551,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr1.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 8.149,
+        "total_ms": 8.517,
+        "bytes": 46441,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr2.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.823,
+        "total_ms": 1.173,
+        "bytes": 59753,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr3.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.894,
+        "total_ms": 1.238,
+        "bytes": 74089,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr4.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.762,
+        "total_ms": 1.055,
+        "bytes": 37225,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr5.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.832,
+        "total_ms": 11.403,
+        "bytes": 65897,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr6.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.977,
+        "total_ms": 1.212,
+        "bytes": 51561,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/docs/protocol.pdf",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.976,
+        "total_ms": 4.03,
+        "bytes": 348526,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/docs/clinical_guidelines.pdf",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 2.983,
+        "total_ms": 11.695,
+        "bytes": 471406,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/api/slots.json",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 102.618,
+        "total_ms": 102.768,
+        "bytes": 727,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/api/clinic.json",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 1.064,
+        "total_ms": 1.185,
+        "bytes": 627,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/api/announcements.json",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.991,
+        "total_ms": 1.112,
+        "bytes": 660,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/js/app.js",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.809,
+        "total_ms": 0.916,
+        "bytes": 704,
+        "x_cache": "HIT",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/js/telemed.js",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 0.955,
+        "total_ms": 1.054,
+        "bytes": 723,
+        "x_cache": "HIT",
+        "conn_reused": true
+      }
+    ],
+    "condition_id": "proxy_warm_honor",
+    "condition_name": "Proxy Warm (Policy: Honor)",
+    "theory_rtt": 1,
+    "theory_plt_ms": 100.0
+  },
+  {
+    "mode": "proxy",
+    "target": "10.0.1.3:8080",
+    "page_load_time_ms": 2246.453,
+    "connections_opened": 1,
+    "total_requests": 21,
+    "bytes_received": 1226795,
+    "status_code_distribution": {
+      "200": 21
+    },
+    "x_cache_distribution": {
+      "REVALIDATED-304": 21
+    },
+    "mean_object_latency_ms": 106.541,
+    "p95_object_latency_ms": 109.443,
+    "requests_per_second": 9.35,
+    "objects": [
+      {
+        "url": "/dashboard",
+        "status": 200,
+        "connect_ms": 0.547,
+        "ttfb_ms": 104.714,
+        "total_ms": 104.841,
+        "bytes": 3309,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": false
+      },
+      {
+        "url": "/static/css/style.css",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.297,
+        "total_ms": 104.456,
+        "bytes": 879,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/css/dashboard.css",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 103.845,
+        "total_ms": 103.928,
+        "bytes": 826,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/logo.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 105.085,
+        "total_ms": 105.445,
+        "bytes": 20852,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/hospital.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 105.931,
+        "total_ms": 106.163,
+        "bytes": 14708,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/stethoscope.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.476,
+        "total_ms": 104.626,
+        "bytes": 12660,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/pulse.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.908,
+        "total_ms": 105.028,
+        "bytes": 6515,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/icons/ecg.png",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 105.306,
+        "total_ms": 105.538,
+        "bytes": 8563,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr1.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 105.161,
+        "total_ms": 106.026,
+        "bytes": 46453,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr2.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 107.842,
+        "total_ms": 108.576,
+        "bytes": 59765,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr3.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 106.968,
+        "total_ms": 107.607,
+        "bytes": 74101,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr4.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 104.58,
+        "total_ms": 105.059,
+        "bytes": 37237,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr5.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 107.151,
+        "total_ms": 107.867,
+        "bytes": 65909,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/images/doctors/dr6.jpg",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 107.744,
+        "total_ms": 108.136,
+        "bytes": 51573,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/docs/protocol.pdf",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 113.567,
+        "total_ms": 121.354,
+        "bytes": 348538,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/docs/clinical_guidelines.pdf",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 106.852,
+        "total_ms": 109.443,
+        "bytes": 471418,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/api/slots.json",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 101.712,
+        "total_ms": 101.763,
+        "bytes": 727,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/api/clinic.json",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 103.659,
+        "total_ms": 103.778,
+        "bytes": 639,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/api/announcements.json",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 105.103,
+        "total_ms": 105.221,
+        "bytes": 672,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/js/app.js",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 105.918,
+        "total_ms": 106.031,
+        "bytes": 716,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      },
+      {
+        "url": "/static/js/telemed.js",
+        "status": 200,
+        "connect_ms": 0.0,
+        "ttfb_ms": 106.365,
+        "total_ms": 106.482,
+        "bytes": 735,
+        "x_cache": "REVALIDATED-304",
+        "conn_reused": true
+      }
+    ],
+    "condition_id": "proxy_warm_revalidate",
+    "condition_name": "Proxy Warm (Policy: Revalidate-Always)",
+    "theory_rtt": 21,
+    "theory_plt_ms": 2100.0
+  }
+]

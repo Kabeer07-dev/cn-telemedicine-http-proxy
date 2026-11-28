@@ -1,0 +1,25 @@
+{
+  "condition_id": "200ms",
+  "condition_name": "Remote Village (200ms RTT)",
+  "rtt_target_ms": 200,
+  "rtt_measured_ms": 200.703,
+  "loss_pct": 0,
+  "mode_id": "persistent",
+  "mode_name": "Direct Persistent",
+  "round": 2,
+  "page_load_time_ms": 5308.669,
+  "connections_opened": 1,
+  "total_requests": 21,
+  "bytes_received": 1226275,
+  "bytes_saved": 0,
+  "cache_hit_ratio": 0.0,
+  "count_304": 0,
+  "status_code_distribution": {
+    "200": 21
+  },
+  "x_cache_distribution": {},
+  "server_connections_accepted": 833,
+  "mean_object_latency_ms": 242.744,
+  "p95_object_latency_ms": 413.056,
+  "requests_per_second": 3.96
+}

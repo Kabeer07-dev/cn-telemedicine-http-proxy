@@ -1,0 +1,21 @@
+condition_id,condition_name,rtt_target_ms,rtt_measured_ms,loss_pct,mode_id,mode_name,runs,plt_mean_ms,plt_std_ms,conns_mean,reqs_mean,bytes_mean,bytes_saved_mean,hit_ratio_mean,count_304_mean,server_conns_mean
+100ms,Regional Town (100ms RTT),100,100.782,0,nonpersistent,Direct Non-Persistent,3,6910.028333333333,209.28209278467506,21.0,21.0,1225535.0,0.0,0.0,0.0,542.0
+100ms,Regional Town (100ms RTT),100,100.782,0,persistent,Direct Persistent,3,2665.4663333333333,102.16284092728307,1.0,21.0,1226275.0,0.0,0.0,0.0,544.0
+100ms,Regional Town (100ms RTT),100,100.782,0,proxy_cold,Proxy Cold,3,2747.2076666666667,31.885277422869198,1.0,21.0,1226601.0,0.0,0.0,0.0,546.0
+100ms,Regional Town (100ms RTT),100,100.782,0,proxy_warm_honor,Proxy Warm (Honor),3,131.38233333333332,5.195059319520163,1.0,21.0,1226592.0,2437744.0,0.6667,2.0,547.0
+100ms,Regional Town (100ms RTT),100,100.782,0,proxy_warm_revalidate,Proxy Warm (Revalidate),3,2263.564,28.51357746758547,1.0,21.0,1226832.0,1218872.0,0.5,21.0,549.0
+200ms,Remote Village (200ms RTT),200,200.703,0,nonpersistent,Direct Non-Persistent,3,13295.807666666668,119.52698676170617,21.0,21.0,1225535.0,0.0,0.0,0.0,831.0
+200ms,Remote Village (200ms RTT),200,200.703,0,persistent,Direct Persistent,3,5310.055333333334,5.1931874926036325,1.0,21.0,1226275.0,0.0,0.0,0.0,833.0
+200ms,Remote Village (200ms RTT),200,200.703,0,proxy_cold,Proxy Cold,3,5300.6410000000005,118.83245063533758,1.0,21.0,1226601.0,0.0,0.0,0.0,835.0
+200ms,Remote Village (200ms RTT),200,200.703,0,proxy_warm_honor,Proxy Warm (Honor),3,253.08133333333333,39.99630863383936,1.0,21.0,1226592.0,2437744.0,0.6667,2.0,836.0
+200ms,Remote Village (200ms RTT),200,200.703,0,proxy_warm_revalidate,Proxy Warm (Revalidate),3,4340.8966666666665,9.608429129328742,1.0,21.0,1226832.0,1218872.0,0.5,21.0,838.0
+200ms_loss2,"Remote Village + Loss (200ms RTT, 2% Loss)",200,200.777,2,nonpersistent,Direct Non-Persistent,3,23642.264666666666,3557.2961129422906,21.0,21.0,1225535.0,0.0,0.0,0.0,1120.0
+200ms_loss2,"Remote Village + Loss (200ms RTT, 2% Loss)",200,200.777,2,persistent,Direct Persistent,3,23978.46166666667,3137.7349109636934,1.0,21.0,1226275.0,0.0,0.0,0.0,1122.0
+200ms_loss2,"Remote Village + Loss (200ms RTT, 2% Loss)",200,200.777,2,proxy_cold,Proxy Cold,3,21761.88466666667,1807.383480979155,1.0,21.0,1226601.0,0.0,0.0,0.0,1124.0
+200ms_loss2,"Remote Village + Loss (200ms RTT, 2% Loss)",200,200.777,2,proxy_warm_honor,Proxy Warm (Honor),3,242.49666666666667,7.62695118204733,1.0,21.0,1226606.6666666667,2437744.0,0.6667,2.0,1125.0
+200ms_loss2,"Remote Village + Loss (200ms RTT, 2% Loss)",200,200.777,2,proxy_warm_revalidate,Proxy Warm (Revalidate),3,4362.495666666667,29.054036024850866,1.0,21.0,1226832.0,1218872.0,0.5,21.0,1127.0
+20ms,City Clinic (20ms RTT),20,20.646,0,nonpersistent,Direct Non-Persistent,3,1451.6786666666667,66.20622896928448,21.0,21.0,1225535.0,0.0,0.0,0.0,253.0
+20ms,City Clinic (20ms RTT),20,20.646,0,persistent,Direct Persistent,3,624.8996666666667,12.234565964239769,1.0,21.0,1226275.0,0.0,0.0,0.0,255.0
+20ms,City Clinic (20ms RTT),20,20.646,0,proxy_cold,Proxy Cold,3,655.2523333333334,35.46562612352044,1.0,21.0,1226601.0,0.0,0.0,0.0,257.0
+20ms,City Clinic (20ms RTT),20,20.646,0,proxy_warm_honor,Proxy Warm (Honor),3,56.671,1.172506716398676,1.0,21.0,1226592.0,2437744.0,0.6667,2.0,258.0
+20ms,City Clinic (20ms RTT),20,20.646,0,proxy_warm_revalidate,Proxy Warm (Revalidate),3,542.4513333333333,33.406062957692804,1.0,21.0,1226832.0,1218872.0,0.5,21.0,260.0

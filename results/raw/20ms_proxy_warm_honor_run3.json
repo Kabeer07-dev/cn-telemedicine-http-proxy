@@ -1,0 +1,28 @@
+{
+  "condition_id": "20ms",
+  "condition_name": "City Clinic (20ms RTT)",
+  "rtt_target_ms": 20,
+  "rtt_measured_ms": 20.646,
+  "loss_pct": 0,
+  "mode_id": "proxy_warm_honor",
+  "mode_name": "Proxy Warm (Honor)",
+  "round": 3,
+  "page_load_time_ms": 55.757,
+  "connections_opened": 1,
+  "total_requests": 21,
+  "bytes_received": 1226592,
+  "bytes_saved": 2437744,
+  "cache_hit_ratio": 0.6667,
+  "count_304": 2,
+  "status_code_distribution": {
+    "200": 21
+  },
+  "x_cache_distribution": {
+    "HIT": 20,
+    "REVALIDATED-304": 1
+  },
+  "server_connections_accepted": 287,
+  "mean_object_latency_ms": 2.461,
+  "p95_object_latency_ms": 7.518,
+  "requests_per_second": 376.64
+}

@@ -1,0 +1,28 @@
+{
+  "condition_id": "200ms_loss2",
+  "condition_name": "Remote Village + Loss (200ms RTT, 2% Loss)",
+  "rtt_target_ms": 200,
+  "rtt_measured_ms": 200.777,
+  "loss_pct": 2,
+  "mode_id": "proxy_warm_honor",
+  "mode_name": "Proxy Warm (Honor)",
+  "round": 2,
+  "page_load_time_ms": 240.481,
+  "connections_opened": 1,
+  "total_requests": 21,
+  "bytes_received": 1226607,
+  "bytes_saved": 2437744,
+  "cache_hit_ratio": 0.6667,
+  "count_304": 2,
+  "status_code_distribution": {
+    "200": 21
+  },
+  "x_cache_distribution": {
+    "HIT": 20,
+    "REVALIDATED-304": 1
+  },
+  "server_connections_accepted": 1125,
+  "mean_object_latency_ms": 11.223,
+  "p95_object_latency_ms": 8.448,
+  "requests_per_second": 87.32
+}

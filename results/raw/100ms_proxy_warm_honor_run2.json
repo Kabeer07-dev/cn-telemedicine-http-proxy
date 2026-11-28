@@ -1,0 +1,28 @@
+{
+  "condition_id": "100ms",
+  "condition_name": "Regional Town (100ms RTT)",
+  "rtt_target_ms": 100,
+  "rtt_measured_ms": 100.782,
+  "loss_pct": 0,
+  "mode_id": "proxy_warm_honor",
+  "mode_name": "Proxy Warm (Honor)",
+  "round": 2,
+  "page_load_time_ms": 135.383,
+  "connections_opened": 1,
+  "total_requests": 21,
+  "bytes_received": 1226592,
+  "bytes_saved": 2437744,
+  "cache_hit_ratio": 0.6667,
+  "count_304": 2,
+  "status_code_distribution": {
+    "200": 21
+  },
+  "x_cache_distribution": {
+    "HIT": 20,
+    "REVALIDATED-304": 1
+  },
+  "server_connections_accepted": 547,
+  "mean_object_latency_ms": 6.254,
+  "p95_object_latency_ms": 4.593,
+  "requests_per_second": 155.12
+}
