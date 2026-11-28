@@ -1,14 +1,13 @@
 # AI Assistance Disclosure
 CS3001 Computer Networks — Project No. 20
 
-In accordance with academic integrity guidelines, this document discloses the assistance of AI engineering tools in the development of this project.
+In accordance with academic integrity guidelines, this document discloses the use of AI tools during the development of this project:
 
-## Tool & Model Information
-* **Tool**: Antigravity Assistant (Google DeepMind)
-* **Model**: Gemini 3.8 Flash (High)
-* **Scope of Assistance**:
-  * Scaffolding bash automation for Linux network namespaces (`ip netns`), `veth` interfaces, software bridge (`br-a`), and `tc netem` delay/loss shaping.
-  * Writing raw socket HTTP/1.1 byte-level parser and state machine conforming to RFC 7230/7231/7234 without using higher-level web frameworks or client libraries (`http.server`, `requests`, `urllib`).
-  * Assisting with reproducible test harnesses, data collection matrices, and Matplotlib visualization pipelines.
-
-All measurements, latency figures, routing tables, and test results documented in this repository were empirically executed and collected within a real Ubuntu on WSL2 Linux environment. No data has been fabricated or simulated via localhost mocks.
+- **AI Assistants Used**:
+  - **Antigravity (Google DeepMind)** assisted with code generation, test scaffolding, bash namespace automation, and documentation formatting.
+  - **Claude (Anthropic)** assisted with project planning, experimental design review, and diagnostic verification steps.
+- **Human Review & Verification**:
+  - The project team reviewed, modified, and tested all source files, scripts, and benchmark pipelines.
+  - All measurements, latency numbers, packet captures, routing tables, and test results in this repository were empirically executed and collected inside a real Ubuntu on WSL2 Linux network-namespace testbed; no data was fabricated.
+- **Local Offline Explainer (`explainer/explain.py`)**:
+  - The post-run log explainer performs deterministic fact extraction from `logs/proxy_decisions.jsonl` and `logs/server_access.jsonl`, and optionally queries a local Ollama instance (`http://localhost:11434`, default `phi3:mini`, `temperature=0.1`) with a deterministic `[template mode]` fallback when Ollama is offline.

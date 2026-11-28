@@ -1,15 +1,13 @@
 # CS3001 Computer Networks — Project No. 20
 ## HTTP/1.1 Server and Caching Proxy for Low-Bandwidth Telemedicine: Persistent Connections and Conditional GET
 
-An end-to-end, reproducible network engineering testbed evaluating HTTP/1.1 transport efficiency, persistent connections (keep-alive), and forward proxy caching over emulated slow WAN links connecting rural clinics to hospital data centers.
+An end-to-end, reproducible Linux network-namespace testbed evaluating HTTP/1.1 persistent connections (`Keep-Alive`), conditional GET (`ETag` / `If-None-Match`, `Last-Modified` / `If-Modified-Since`, `304 Not Modified`), and forward proxy caching over emulated high-RTT / lossy WAN links connecting a rural clinic to a central hospital server. Built with **Python standard library raw sockets only** (no web frameworks).
 
 ---
 
-## 1. Network Topology & Emulation Architecture
+## 1. Network Topology & Addressing
 
-The system uses 5 isolated Linux network namespaces interconnected with virtual Ethernet (`veth`) pairs, a software bridge, and kernel static routing:
-
-```
+```text
 +-------------------------------------------------------------------------------+
 | CLINIC LAN (Subnet A: 10.0.1.0/24)                                            |
 |                                                                               |
@@ -24,7 +22,7 @@ The system uses 5 isolated Linux network namespaces interconnected with virtual 
 +-----------------+--------+-----------+----------------------------------------+
                            |
                            | Subnet B Transit (10.0.2.0/30)
-                           | [tc netem RTT / 2 egress delay on each side]
+                           | [tc netem RTT/2 egress delay + optional loss]
                            |
 +-----------------+--------+-----------+----------------------------------------+
 | HOSPITAL WAN    | 10.0.2.1/30 (r1)   |                                        |
@@ -45,52 +43,54 @@ The system uses 5 isolated Linux network namespaces interconnected with virtual 
 +-------------------------------------------------------------------------------+
 ```
 
----
-
-## 2. Nagle's Algorithm & Delayed-ACK 40 ms Mitigation
-
-### The Problem
-When a server sends HTTP headers and body in separate `send()` syscalls over TCP, the interaction between Nagle's algorithm (`RFC 896`) and TCP Delayed-ACK (`RFC 1122`) causes severe latency spikes:
-1. The client kernel delays sending an ACK for a solitary packet for up to **40 ms** (the delayed-ACK timer), hoping to piggyback the ACK on client data.
-2. The sender's Nagle algorithm refuses to send the second partial packet until the outstanding unacknowledged byte has been ACKed.
-3. This creates an artificial **40 ms dead-time stall** on every HTTP object fetched.
-
-### The Mitigation in this Implementation
-1. **`TCP_NODELAY` on All Sockets**:
-   * Client sockets, origin server listening/worker sockets, and caching proxy listener and upstream pool sockets explicitly set:
-     ```python
-     sock.setsockopt(socket.IPPROTO_TCP, socket.TCP_NODELAY, 1)
-     ```
-     This completely disables Nagle's algorithm, forcing packets to be dispatched immediately.
-2. **Single Contiguous `sendall()`**:
-   * Both `src.server.server` and `src.proxy.proxy` serialize response status line, headers, and body into a single contiguous byte buffer before invoking `sock.sendall(raw_bytes)`. This ensures atomic transmission at the TCP layer.
+| Namespace | Interface(s) | IP Address / CIDR | Role |
+| :--- | :--- | :--- | :--- |
+| `client` | `veth-c-r1` | `10.0.1.2/24` | Telemedicine client & benchmark runner |
+| `proxy` | `veth-p-r1` | `10.0.1.3/24` | Clinic caching HTTP/1.1 proxy (`:8080`) |
+| `r1` | `br-a` (`veth-r1-c`, `veth-r1-p`), `veth-r1-r2` | `10.0.1.1/24`, `10.0.2.1/30` | Clinic gateway router (`RTT/2` egress netem) |
+| `r2` | `veth-r2-r1`, `veth-r2-s` | `10.0.2.2/30`, `10.0.3.1/24` | Hospital gateway router (`RTT/2` egress netem) |
+| `server` | `veth-s-r2` | `10.0.3.2/24` | Hospital origin HTTP/1.1 server (`:8000`) |
 
 ---
 
-## 3. Quick Start & Reproducibility
+## 2. Transport & Experiment Notes
+
+- **`TCP_NODELAY = 1` & Single `sendall()` Framing**: Both `src/server/server.py`, `src/proxy/proxy.py`, and `src/client/client.py` set `TCP_NODELAY = 1` on all sockets and serialize each HTTP response head + body into a single `sendall()` buffer. This eliminates Nagle + TCP Delayed-ACK **40 ms** stalls per object.
+- **`--keepalive-timeout 60`**: While the server and proxy code default to `5.0 s` idle keep-alive timeout (and `benchmarks/run_matrix.py` uses `35.0 s`), `--keepalive-timeout 60` is used for interactive experiments, demos, and PCAP verification so persistent connections remain open across multi-second pauses.
+
+---
+
+## 3. Setup & Reproducibility (`Makefile`)
+
+Run inside Ubuntu / WSL2 with passwordless `sudo`:
 
 ```bash
-# 1. Verify environment prerequisites (WSL2 / Linux kernel, tools)
-make setup
-
-# 2. Build network namespaces, veth interfaces, and static routing
-make topo-up
-
-# 3. Verify routing tables and traceroutes
-make verify-topo
-
-# 4. Run test suites
-make test
-
-# 5. Start server in 'server' namespace (Terminal 1)
-make server
-
-# 6. Start caching proxy in 'proxy' namespace (Terminal 2)
-make proxy
-
-# 7. Run page-load benchmark client in 'client' namespace (Terminal 3)
-make client ARGS="--mode persistent --target 10.0.3.2:8000"
-
-# 8. Teardown topology cleanly
-make topo-down
+make setup       # Check tools (ip, tc, tshark, tcpdump, ab, python3) & create dirs
+make topo-up     # Create 5 namespaces, veth pairs, br-a bridge, and static routes
+make verify-topo # Verify routing tables, pings, and traceroutes
+make test        # Run pytest unit & compliance test suite
+make server      # Start origin server in 'server' namespace (10.0.3.2:8000)
+make proxy       # Start caching proxy in 'proxy' namespace (10.0.1.3:8080)
+make run-all     # Execute full 60-run matrix (4 conditions x 5 modes x 3 runs)
+make analyze     # Generate results/analysis.md and results/plots/*.png
+make demo        # Interactive 10-step live demonstration (demo/live_demo.sh)
+make explain ARGS="--last 1"  # Explain proxy decisions from logs/proxy_decisions.jsonl
+make topo-down   # Tear down namespaces and veth interfaces cleanly
 ```
+
+### Expected Outputs
+- **100 ms RTT page load (`/dashboard` + 20 objects = 21 requests)**:
+  - Direct Non-Persistent: `6910.03 ± 209.28 ms` (`21` TCP connections)
+  - Direct Persistent: `2665.47 ± 102.16 ms` (`1` TCP connection)
+  - Proxy Warm (`honor`): `131.38 ± 5.20 ms` (`20 HIT`, `1 REVALIDATED-304`, `366 B` WAN bytes)
+  - Proxy Warm (`revalidate-always`): `2263.56 ± 28.51 ms` (`21 REVALIDATED-304`, `7,650 B` WAN bytes)
+- **Generated artifacts**: `results/summary.md`, `results/summary.csv`, `results/analysis.md`, `results/wan_bytes.md`, `results/plots/*.png`, `evidence/pcap/*.pcap`, `evidence/pcap_verification.md`, and `REPORT_DATA.md`.
+
+---
+
+## 4. Troubleshooting
+
+- **`tc netem` missing (`RTNETLINK answers: No such file or directory` / `Error: Specified qdisc kind is unknown`)**: Ensure kernel module `sch_netem` is loaded (`sudo modprobe sch_netem`). On WSL2, verify your kernel includes `CONFIG_NET_SCH_NETEM` via `bash scripts/check_env.sh`.
+- **Stale namespaces or interfaces (`File exists`)**: Run `make topo-down` before `make topo-up` to remove leftover namespaces and `veth-*` / `br-a` devices.
+- **Address / port already in use (`Address already in use`)**: Stop lingering processes with `sudo pkill -f src.server.server; sudo pkill -f src.proxy.proxy`.
+- **CRLF line endings on `.sh` scripts (edited from Windows)**: If bash prints `\r: command not found`, normalize line endings with `sed -i 's/\r$//' scripts/*.sh demo/*.sh`.

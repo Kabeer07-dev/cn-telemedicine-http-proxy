@@ -3,7 +3,7 @@
 SHELL := /bin/bash
 PYTHON := python3
 
-.PHONY: all setup topo-up topo-down verify-topo server proxy test run-all analyze demo clean
+.PHONY: all setup topo-up topo-down verify-topo server proxy test run-all analyze demo explain clean
 
 all: setup topo-up
 
@@ -51,6 +51,10 @@ analyze:
 demo:
 	@echo "Launching live demonstration..."
 	@bash demo/live_demo.sh
+
+explain:
+	@echo "Running offline AI explainer..."
+	@$(PYTHON) explainer/explain.py $(ARGS)
 
 clean:
 	@echo "Cleaning runtime artifacts and logs..."
