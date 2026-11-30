@@ -132,6 +132,18 @@ class CacheStore:
         if cc["no_store"] or cc["private"]:
             return False, "private_no_store"
 
+        # Check Content-Length to avoid caching empty bodies for non-empty resources (e.g. from HEAD requests)
+        cl = None
+        for k, v in headers.items():
+            if k.lower() == "content-length":
+                try:
+                    cl = int(v)
+                except ValueError:
+                    pass
+                break
+        if cl is not None and cl > 0 and len(body) == 0:
+            return False, "empty_body_for_non_empty_content"
+
         # Extract etag and last-modified
         etag = None
         last_modified = None

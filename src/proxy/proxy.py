@@ -190,8 +190,12 @@ class CachingProxy:
                 if method == "POST":
                     cl_header = headers.get("content-length")
                     if cl_header is None:
-                        raise HttpError(411, "Length Required")
-                    content_length = int(cl_header)
+                        if path == "/_proxy/reset":
+                            content_length = 0
+                        else:
+                            raise HttpError(411, "Length Required")
+                    else:
+                        content_length = int(cl_header)
                     body = recv_exact_bytes(client_sock, recv_buffer, content_length)
 
                 req = HttpRequest(method, path, query, version, headers, body, raw_target)
@@ -377,7 +381,8 @@ class CachingProxy:
             with self._stats_lock:
                 self.revalidated_200_count += 1
 
-            self.cache.put(req.path, upstream_resp.status_code, upstream_resp.headers, upstream_resp.body)
+            if req.method != "HEAD":
+                self.cache.put(req.path, upstream_resp.status_code, upstream_resp.headers, upstream_resp.body)
             upstream_resp.set_header("X-Cache", "REVALIDATED-200")
             upstream_resp.set_header("Age", "0")
             return upstream_resp, "REVALIDATED-200", "stale_revalidated_200", up_bytes, 0, reused
@@ -392,6 +397,13 @@ class CachingProxy:
         upstream_resp, up_bytes, reused = self._forward_upstream(req)
 
         if upstream_resp.status_code == 200:
+            if req.method == "HEAD":
+                with self._stats_lock:
+                    self.bypass_count += 1
+                upstream_resp.set_header("X-Cache", "MISS")
+                upstream_resp.set_header("Age", "0")
+                return upstream_resp, "MISS", "head_method_not_stored", up_bytes, 0, reused
+
             stored, reason = self.cache.put(
                 req.path, upstream_resp.status_code, upstream_resp.headers, upstream_resp.body
             )
